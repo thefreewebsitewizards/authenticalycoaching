@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energetic Alchemy of Denver | Life Coaching & Energy Healing</title>
+    <meta name="description" content="Transform your energy and align with your truth through Aly Jobson's life coaching and energy healing services in Denver.">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="font-sans text-black bg-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white bg-opacity-90 shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <a href="#" class="text-2xl font-serif font-semibold text-black">Energetic Alchemy</a>
+                <div class="hidden md:flex items-center justify-center flex-1">
+                    <div class="flex space-x-8">
+                        <a href="#home" class="text-black hover:text-gold transition duration-300">Home</a>
+                        <a href="#about" class="text-black hover:text-gold transition duration-300">About</a>
+                        <a href="#services" class="text-black hover:text-gold transition duration-300">Services</a>
+                        <a href="#faq" class="text-black hover:text-gold transition duration-300">FAQ</a>
+                        <a href="#contact" class="text-black hover:text-gold transition duration-300">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center">
+                    <div class="search-container">
+                        <input type="text" class="search-input" placeholder="Search..." id="desktop-search">
+                        <button class="search-button" id="desktop-search-btn">
+                            <i data-feather="search" class="w-4 h-4"></i>
+                        </button>
+                        <div class="search-results" id="desktop-search-results"></div>
+                    </div>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-white w-full shadow-lg" id="mobile-menu">
+            <div class="mobile-search-container">
+                <div class="relative">
+                    <input type="text" class="mobile-search-input" placeholder="Search..." id="mobile-search">
+                    <button class="search-button" id="mobile-search-btn">
+                        <i data-feather="search" class="w-4 h-4"></i>
+                    </button>
+                    <div class="search-results" id="mobile-search-results"></div>
+                </div>
+            </div>
+            <div class="flex flex-col space-y-4 py-4 px-4">
+                <a href="#home" class="text-black hover:text-gold transition duration-300">Home</a>
+                <a href="#about" class="text-black hover:text-gold transition duration-300">About</a>
+                <a href="#services" class="text-black hover:text-gold transition duration-300">Services</a>
+                <a href="#faq" class="text-black hover:text-gold transition duration-300">FAQ</a>
+                <a href="#contact" class="text-black hover:text-gold transition duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center text-white pt-20">
+        <div class="max-w-4xl mx-auto px-6 text-center" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6">Energetic Alchemy of Denver</h1>
+            <p class="text-xl md:text-2xl mb-10">Transform Your Energy, Align with Your Truth</p>
+            <a href="#services" class="bg-gold hover:bg-opacity-90 text-white font-medium py-3 px-8 rounded-full transition duration-300 inline-block">Explore Services</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-gold mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <img src="http://static.photos/people/640x360/1" alt="Aly Jobson" class="rounded-lg shadow-lg w-full max-w-md mx-auto border-4 border-gold">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <p class="text-lg mb-6">Hi, I'm Aly Jobson, the heart behind Energetic Alchemy of Denver. As a life coach, space holder, and intuitive guide, I specialize in helping people shift energy, release what no longer serves, and step into deeper alignment with themselves.</p>
+                    <p class="text-lg mb-6">My work weaves together crystal wisdom, meditation, and intentional practices that bring clarity, calm, and empowerment. I believe transformation doesn't have to be complicated—it's about creating space for what's real, true, and alive within you.</p>
+                    <p class="text-lg">Whether I'm supporting an intimate gathering, guiding an energetic reset, or holding sacred space at an event, my mission is simple: to alchemize energy so you can feel more grounded, present, and connected.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-sage bg-opacity-10">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold mb-4 text-white">Services</h2>
+                <div class="w-24 h-1 bg-gold mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                <!-- Service 1: 1:1 Energy Healings -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-gold mb-4">
+                        <i data-feather="heart" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-semibold mb-4">1:1 Energy Healings</h3>
+                    <p class="mb-6">Personalized energetic support designed to help you release what no longer serves and reconnect with your natural flow. Each session is tailored to your unique needs using crystals, meditation, and intuitive guidance.</p>
+                    
+                    <div class="space-y-4 mb-6">
+                        <div class="border-l-4 border-gold pl-4">
+                            <h4 class="font-semibold text-lg">In Person (Denver)</h4>
+                            <p class="text-sm text-gray-600">Come into a sacred space where crystals, meditation, and intuitive guidance support your energetic reset. Each session is customized to help you release what no longer serves and reconnect with your natural flow.</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-gold pl-4">
+                            <h4 class="font-semibold text-lg">Remote (Anywhere)</h4>
+                            <p class="text-sm text-gray-600">Energy knows no bounds. Remote sessions allow you to receive the same support and transformation from the comfort of your home. Through guided meditation, energy work, and personalized integration practices, you'll feel grounded, clear, and renewed.</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="text-gold font-medium hover:underline inline-flex items-center">
+                        Book Your Session <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+                
+                <!-- Service 2: Energetic Alchemy for Events -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-gold mb-4">
+                        <i data-feather="users" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-semibold mb-4">Energetic Alchemy for Events</h3>
+                    <p class="mb-6">Elevate the atmosphere of your gathering with on-site energetic support. Whether it's a retreat, workshop, wedding, or community event, I hold space so participants feel grounded, present, and connected.</p>
+                    
+                    <div class="mb-6">
+                        <p class="font-medium mb-2">Options include:</p>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li><strong>Opening & Closing Ceremonies</strong> – Setting intentional tone and integration</li>
+                            <li><strong>Guided Meditations</strong> – Bringing calm and presence into the flow of the event</li>
+                            <li><strong>Energetic Holding</strong> – Quiet, steady support so you can focus on leading while I tend to the energy of the room</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="#contact" class="text-gold font-medium hover:underline inline-flex items-center">
+                        Inquire About Your Event <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-serif font-bold mb-4">Frequently Asked Questions</h2>
+                <div class="w-24 h-1 bg-gold mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 mx-auto" data-aos="fade-right">
+                    <div class="space-y-4">
+                        <div class="border border-gray-200 rounded-lg overflow-hidden">
+                            <button class="faq-toggle w-full text-left p-6 hover:bg-gray-50 transition duration-300 focus:outline-none" onclick="toggleFAQ(this)">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="text-xl font-serif font-semibold text-gold">What should I expect during an energy healing session?</h3>
+                                    <i data-feather="chevron-down" class="transform transition-transform duration-300"></i>
+                                </div>
+                            </button>
+                            <div class="faq-content hidden">
+                                <p class="text-gray-700 pb-6">Each session begins with a brief consultation to understand your current needs. You'll then relax in a comfortable position while I guide you through meditation and use crystals, sound, and intuitive techniques to help shift your energy. Most clients feel deeply relaxed and report a sense of clarity and lightness afterward.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden">
+                            <button class="faq-toggle w-full text-left p-6 hover:bg-gray-50 transition duration-300 focus:outline-none" onclick="toggleFAQ(this)">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="text-xl font-serif font-semibold text-gold">How often should I schedule sessions?</h3>
+                                    <i data-feather="chevron-down" class="transform transition-transform duration-300"></i>
+                                </div>
+                            </button>
+                            <div class="faq-content hidden">
+                                <p class="text-gray-700 pb-6">This varies by individual needs and goals. Some clients benefit from weekly sessions during periods of transition, while others prefer monthly maintenance sessions. We'll discuss what's right for you during your first visit.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden">
+                            <button class="faq-toggle w-full text-left p-6 hover:bg-gray-50 transition duration-300 focus:outline-none" onclick="toggleFAQ(this)">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="text-xl font-serif font-semibold text-gold">Do remote sessions work as well as in-person?</h3>
+                                    <i data-feather="chevron-down" class="transform transition-transform duration-300"></i>
+                                </div>
+                            </button>
+                            <div class="faq-content hidden">
+                                <p class="text-gray-700 pb-6">Yes! Energy transcends physical space, and many clients find remote sessions equally effective. The experience is slightly different but the energetic shifts and benefits are the same.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg overflow-hidden">
+                            <button class="faq-toggle w-full text-left p-6 hover:bg-gray-50 transition duration-300 focus:outline-none" onclick="toggleFAQ(this)">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="text-xl font-serif font-semibold text-gold">What types of events do you support?</h3>
+                                    <i data-feather="chevron-down" class="transform transition-transform duration-300"></i>
+                                </div>
+                            </button>
+                            <div class="faq-content hidden">
+                                <p class="text-gray-700 pb-6">I provide energetic support for retreats, workshops, weddings, corporate events, women's circles, and any gathering where people want to feel more connected and grounded. Each event is customized to your specific needs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-sage bg-opacity-10">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-serif font-bold mb-4 text-white">Contact</h2>
+                <div class="w-24 h-1 bg-gold mx-auto"></div>
+                <p class="mt-6 max-w-2xl mx-auto text-white">Ready to begin your energetic transformation? Reach out to schedule a session or ask questions.</p>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <form class="space-y-6" id="contact-form">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium">Name *</label>
+                            <input type="text" id="name" name="name" required class="mt-1 block w-full border-b border-gray-300 focus:border-gold py-2 px-1 focus:outline-none">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium">Email *</label>
+                            <input type="email" id="email" name="email" required class="mt-1 block w-full border-b border-gray-300 focus:border-gold py-2 px-1 focus:outline-none">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="subject" class="block text-sm font-medium">Subject *</label>
+                        <select id="subject" name="subject" required class="mt-1 block w-full border-b border-gray-300 focus:border-gold py-2 px-1 focus:outline-none bg-white">
+                            <option value="">Select a service...</option>
+                            <option value="1:1 Energy Healing (In Person)">1:1 Energy Healing (In Person)</option>
+                            <option value="1:1 Energy Healing (Remote)">1:1 Energy Healing (Remote)</option>
+                            <option value="Energetic Alchemy for Events">Energetic Alchemy for Events</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium">Message *</label>
+                        <textarea id="message" name="message" rows="4" required class="mt-1 block w-full border-b border-gray-300 focus:border-gold py-2 px-1 focus:outline-none" placeholder="Tell me about what you're looking for..."></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full bg-gold hover:bg-opacity-90 text-white font-medium py-3 px-6 rounded-full transition duration-300">Send Message</button>
+                    </div>
+                </form>
+                
+                <div class="mt-12 pt-8 border-t border-gray-200 text-center">
+                    <h3 class="text-lg font-serif font-medium mb-4">Other Ways to Connect</h3>
+                    <div class="flex justify-center space-x-6">
+                        <a href="mailto:hello@energeticalchemy.com" class="text-black hover:text-gold transition duration-300">
+                            <i data-feather="mail" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-black hover:text-gold transition duration-300">
+                            <i data-feather="instagram" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-black hover:text-gold transition duration-300">
+                            <i data-feather="facebook" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-serif font-semibold text-white">Energetic Alchemy</a>
+                    <p class="mt-2 text-gray-400">Transform Your Energy, Align with Your Truth</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#home" class="text-gray-400 hover:text-white transition duration-300">Home</a>
+                    <a href="#about" class="text-gray-400 hover:text-white transition duration-300">About</a>
+                    <a href="#services" class="text-gray-400 hover:text-white transition duration-300">Services</a>
+                    <a href="#faq" class="text-gray-400 hover:text-white transition duration-300">FAQ</a>
+                    <a href="#contact" class="text-gray-400 hover:text-white transition duration-300">Contact</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
+                <p>&copy; 2023 Energetic Alchemy of Denver. All rights reserved.</p>
+                <p class="mt-2">Made by <a href="https://thefreewebsitewizards.com/" target="_blank" class="text-gold hover:text-white transition duration-300">The Free Website Wizards</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
